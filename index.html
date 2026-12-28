@@ -1717,7 +1717,7 @@ VERSES.forEach(v=>{v.ref=`${v.b} ${v.c}:${v.a}${v.z>v.a?'–'+v.z:''}`;v.full=v.
 /* one shared file holds the words: the library, flashcards, quizzes, chase and exams all read bom1920.json */
 const Verses={load(){return this.p=this.p||fetch('bom1920.json').then(r=>{if(!r.ok)throw Error('no verse file');return r.json()}).then(B=>this.fill(B)).catch(e=>{this.p=null;throw e})},
   fill(B){for(const v of VERSES)if(!v.v){v.v=B.find(c=>c.b==v.b&&c.c==v.c).v.slice(v.a-1,v.z);v.full=v.v.join(' ')}return B}};
-const CREDIT='Book of Mormon text: 1920 edition (public domain in the United States). Wording may differ slightly from the current edition. Go & Do is an independent study game and not an official product of The Church of Jesus Christ of Latter-day Saints.',NOVERSE='This verse is not here yet. We are waiting for a scan of its page from the 1920 edition.';
+const CREDIT='Book of Mormon text: 1920 edition (public domain in the United States). Wording may differ slightly from the current edition. Three clear printing errors in the 1920 book were corrected (Alma 42:1, 48:1 and 51:7). Go & Do is an independent study game and not an official product of The Church of Jesus Christ of Latter-day Saints.',NOVERSE='This verse is not here yet. We are waiting for a scan of its page from the 1920 edition.';
 const keyText=v=>v.v[v.k-v.a],words=s=>s.split(/\s+/).filter(Boolean),bare=s=>s.toLowerCase().replace(/[^a-z' ]/g,'');
 const cap1=s=>s.charAt(0).toUpperCase()+s.slice(1);
 /* a readable piece of the passage, 10 to 30 words, that starts and ends on a pause */
