@@ -1,0 +1,14 @@
+{
+  "name": "Go & Do",
+  "short_name": "Go & Do",
+  "description": "A cute 3D scripture chase adventure.",
+  "id": "/",
+  "start_url": "/?play=1",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d6e7a",
+  "theme_color": "#0d6e7a",
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
